@@ -1,3 +1,5 @@
+import { Util } from "./Util";
+
 export class Personagem{
     nome: string;
     classe: string;
@@ -24,6 +26,7 @@ export class Personagem{
         this.poderAtaque = 0;
     }
     treinarPodertAtaque(): void{
-        this.poderAtaque += 3 +this.poderAtaque*1.1;
+        const incrementoDoTreino: number = Util.gerarNumeroAleatoria(5,15) 
+        this.poderAtaque += incrementoDoTreino + this.poderAtaque*1.1;
     }
 }
